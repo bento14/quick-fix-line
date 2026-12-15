@@ -11,9 +11,8 @@ into a three-day rewrite.
 
 `main.py` writes one status line to `/output/entry.txt`:
 
-> Day 3 update: quick fix complete! I corrected one date format, so we
-> now have our own calendar and everyone's birthday has moved. Please
-> update your invitations.
+> Day 3: quick fix complete! I fixed the one failing test by rewriting
+> the app until the test felt included. All green, no notes.
 
 Run: `python3 main.py`
 
