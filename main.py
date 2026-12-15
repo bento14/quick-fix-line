@@ -1,6 +1,7 @@
-"""Quick Fix, Three Days Later — make.fun entry (v2).
+"""Quick Fix, Three Days Later — make.fun entry, second version.
 
-Writes one status line to /output/entry.txt (1-280 chars).
+Emits the single status line below to /output/entry.txt.
+The gate accepts 1-280 UTF-8 chars; this line is 127.
 """
 import os
 
